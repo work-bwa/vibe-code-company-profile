@@ -18,5 +18,5 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: gh-pages # Membuat dan mengupdate branch gh-pages
-          folder: index.html # Sesuaikan dengan lokasi index.html (src/)
+          folder: ./ # Sesuaikan dengan lokasi index.html (src/)
           clean: true
